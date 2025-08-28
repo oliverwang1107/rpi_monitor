@@ -1,0 +1,62 @@
+
+---
+
+# 🧾 .gitignore
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.python-version
+.venv/
+venv/
+ENV/
+pip-wheel-metadata/
+
+# Tools / Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.ipynb_checkpoints/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Env & Secrets
+.env
+*.env
+.env.*
+.envrc
+
+# Logs
+logs/
+*.log
+
+# DB / Data
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.pid
+
+# Node (若未使用可留著)
+node_modules/
+
+# Misc
+# Scriptable 匯出的檔案（若存放於 repo）
+*.scriptable
